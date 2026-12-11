@@ -1,5 +1,7 @@
-trojan://RYu8qCUwDP80Ts6d36977u6o0ea1qb0U@132.243.223.7:443?alpn=h2&fp=firefox&serviceName=ajv&sni=fl.global-cdn.org&type=grpc#🇫🇮|@oneclickvpnkeys|122.92
-trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@sclass-c2.catcat321.com:20003?allowInsecure=1#🇺🇸|@oneclickvpnkeys|100.58
-trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@sclass-c2.catcat321.com:20003?allowInsecure=0&headerType=none&insecure=0&security=tls&sni=hk.catxstar.com&type=tcp#🇺🇸|@v2ray1_ng|103.98
-trojan://dQDQCtns4R@162.159.138.232:443?host=fadaei.movieland.top&path=static34528&security=tls&sni=fadaei.movieland.top&type=ws#🇺🇸|@ovpn2|2.26
-trojan://Ixtv9_2nDz2YYxxiM3Q7Xncf1OZRHSDF@46.203.233.127:8446?allowInsecure=0&alpn=http%2F1.1&fp=chrome&headerType=none&insecure=0&security=tls&sni=filesf1c9.static.tv-av.fun&type=tcp#🇩🇪|@ConfigsHUB|unavailable
+trojan://RYu8qCUwDP80Ts6d36977u6o0ea1qb0U@132.243.223.7:443?alpn=h2&fp=firefox&serviceName=ajv&sni=fl.global-cdn.org&type=grpc#🇫🇮|@oneclickvpnkeys|170.42
+trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@sclass-c2.catcat321.com:20003?allowInsecure=1#🇺🇸|@oneclickvpnkeys|122.25
+trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@sclass-c2.catcat321.com:20003?allowInsecure=0&headerType=none&insecure=0&security=tls&sni=hk.catxstar.com&type=tcp#🇺🇸|@v2ray1_ng|52.54
+trojan://RYu8qCUwDP80Ts6d36977u6o0ea1qb0U@132.243.223.7:443?allowInsecure=0&alpn=h2&fp=firefox&insecure=0&mode=gun&security=tls&serviceName=ajv&sni=fl.global-cdn.org&type=grpc#🇫🇮|@v2ray1_ng|176.54
+trojan://dQDQCtns4R@162.159.138.232:443?host=fadaei.movieland.top&path=static34528&security=tls&sni=fadaei.movieland.top&type=ws#🇺🇸|@ovpn2|5.74
+trojan://jcTG9WSWMJAmR4rv10xpww@199.232.78.159:443?host=copy_az_channel_NUFiLTER_7i.global.ssl.fastly.net.&path=%2FTELEGRAM-%40NUFiLTER-TELEGRAM-%40NUFiLTER-TELEGRAM-%40NUFiLTER-TELEGRAM-%40NUFiLTER-TELEGRAM-%40NUFiLTER-TELEGRAM-%40NUFiLTER-TELEGRAM-%40NUFiLTER-TELEGRAM-%40NUFiLTER&pcs=cd6e838b9bfe31cab8b3d5c858b0d6223fe84ece236c1fdb281be93c302e1e6e&pinSHA256=cd6e838b9bfe31cab8b3d5c858b0d6223fe84ece236c1fdb281be93c302e1e6e&security=tls&sni=cdn.akamai.steamstatic.com&type=ws#🇺🇸|@ConfigsHUB|9.81
+trojan://Ixtv9_2nDz2YYxxiM3Q7Xncf1OZRHSDF@46.203.233.127:8446?allowInsecure=0&alpn=http%2F1.1&fp=chrome&headerType=none&insecure=0&security=tls&sni=filesf1c9.static.tv-av.fun&type=tcp#🇩🇪|@ConfigsHUB|152.41
